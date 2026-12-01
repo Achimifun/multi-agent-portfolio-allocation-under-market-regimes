@@ -1,6 +1,6 @@
-# Multi-Agent Quantitative Investment Strategies
+# Multi-Agent Portfolio Allocation under Market Regimes
 
-Replication package for the manuscript submitted to *Risks*.
+Replication package for *Multi-Agent Portfolio Allocation under Market Regimes: Signal–State Complementarity, Transaction Costs, and Evidence from Chinese A-Shares*, submitted to *Risks*.
 
 ## Contents
 
