@@ -1,6 +1,6 @@
-# Multi-Agent Portfolio Allocation under Market Regimes
+# The Value of Regime Gating in Portfolio Allocation: A Signal–State Complementarity Approach
 
-Replication package for *Multi-Agent Portfolio Allocation under Market Regimes: Signal–State Complementarity, Transaction Costs, and Evidence from Chinese A-Shares*, submitted to *Risks*.
+Replication package for *The Value of Regime Gating in Portfolio Allocation: A Signal–State Complementarity Approach*, submitted to *Risks*.
 
 ## Contents
 
